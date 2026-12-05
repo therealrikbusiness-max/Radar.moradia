@@ -1,13 +1,13 @@
-# RADAR MORADIA — relatório de 2026-12-04T19:43:51+00:00
+# RADAR MORADIA — relatório de 2026-12-05T03:39:13+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 227 | — |
+| chavesnamao | ok | 240 | — |
 
-**Resumo:** 0 prioridade · 0 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 115 indisponíveis
+**Resumo:** 0 prioridade · 0 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 118 indisponíveis
 
 ## 📊 Panorama da área-alvo
 - Anúncios do tipo procurado na área-alvo (ativos): **4**; acima do teto: **4**.
@@ -44,7 +44,6 @@ _Nenhum anúncio nesta categoria._
 - [Casa](https://www.chavesnamao.com.br/imovel/casa-para-alugar-sp-campinas-jardim-maringa-RS1290/id-29843073/) — Jardim Maringá, R$ 1.290,00
 - [Apartamento para Aluguel - Jardim San Diego, 2 Quartos,  50 m² - Campinas](https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-sp-campinas-jardim-san-diego-RS1338/id-48422904/) — Jardim San Diego, R$ 1.338,00
 - [Sala para alugar, 30 m² por R$ 1.200,00/mês - Santa Cecília - Paulínia/SP](https://www.chavesnamao.com.br/imovel/conj-comercial-sala-para-alugar-sp-paulinia-santa-cecilia-RS1200/id-36775527/) — Santa Cecília, R$ 1.200,00
-- [Casa com 2 dormitórios para alugar, 80 m² por R$ 1.200,00/mês - Vila Aeroporto - Campinas/SP](https://www.chavesnamao.com.br/imovel/casa-para-alugar-sp-campinas-vila-aeroporto-RS1200/id-47393289/) — Vila Aeroporto, R$ 1.200,00
 - [Casa com 1 dormitório para alugar, 50 m² por R$ 1.370/mês -CAMB- Vila Progresso - Campinas/SP](https://www.chavesnamao.com.br/imovel/casa-para-alugar-sp-campinas-vila-progresso-RS1300/id-48151667/) — Vila Progresso, R$ 1.300,00
 - [Apartamento residencial de 2 quartos para alugar na Vila Abaeté, Campinas](https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-sp-campinas-vila-abaete-RS1240/id-48081138/) — Vila Abaeté, R$ 1.240,00
 - [Sala Comercial para alugar em Vila Trinta E Um De Março de 36.00m² com 1 Garagem](https://www.chavesnamao.com.br/imovel/conj-comercial-sala-para-alugar-sp-campinas-vila-trinta-e-um-de-marco-RS990/id-47948791/) — Vila Trinta e Um de Março, R$ 990,00
@@ -60,6 +59,7 @@ _Nenhum anúncio nesta categoria._
 - [Apartamento para Aluguel - Jardim das Bandeiras, 2 Quartos,  46 m² - Campinas](https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-sp-campinas-jardim-das-bandeiras-RS1325/id-48571971/) — Jardim das Bandeiras, R$ 1.325,00
 - [Apartamento para locação, 50m² - Condomínio Marquês de Três Rios - Botafogo, Campinas/SP](https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-sp-campinas-jardim-conceicao-RS1230/id-48617074/) — Jardim Conceição, R$ 1.230,00
 - [Kitnet / Stúdio](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-magnolia-RS900/id-10813811/) — Jardim Magnólia, R$ 900,00
+- [Sala comercial](https://www.chavesnamao.com.br/imovel/conj-comercial-sala-para-alugar-sp-campinas-vila-lemos-RS1200/id-45804805/) — Vila Lemos, R$ 1.200,00
 
 ---
 Dados conforme publicados pelos anunciantes; campos "não informado" não foram publicados. Confirme valores e condições diretamente com o anunciante antes de qualquer pagamento.
