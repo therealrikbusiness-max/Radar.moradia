@@ -1,13 +1,13 @@
-# RADAR MORADIA — relatório de 2026-12-16T20:17:39+00:00
+# RADAR MORADIA — relatório de 2026-12-17T02:26:02+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 226 | — |
+| chavesnamao | ok | 245 | — |
 
-**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 150 indisponíveis
+**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 153 indisponíveis
 
 ## 📊 Panorama da área-alvo
 - Anúncios do tipo procurado na área-alvo (ativos): **7**; acima do teto: **6**.
@@ -26,7 +26,7 @@ _Nenhum anúncio nesta categoria._
 - **Mobiliado:** não informado · **Contas incluídas:** não informado
 - **Caução/garantia:** não informado
 - **Contato:** não informado · WhatsApp: —
-- **Publicado:** não informado · **Verificado:** 2026-12-16T20:17:39+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
+- **Publicado:** não informado · **Verificado:** 2026-12-17T02:26:02+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
 - **Pontuação:** 43/100 — região: Alto de Pinheiros (+10); tipo: casa_1_quarto (+15); total R$ 1.100 (+18)
 
 ## 🟠 Preço divergente — título cita valor dentro do teto (verificar no anúncio)
