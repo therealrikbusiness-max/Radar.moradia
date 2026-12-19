@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T15:54:48+00:00",
+  "gerado_em": "2026-12-19T19:50:37+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,7 +11,7 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 204,
+      "coletados": 223,
       "paginas": 24,
       "cobertura_completa": true,
       "erros": []
@@ -44,7 +44,7 @@
       "anunciante": null,
       "preco_titulo": null,
       "alertas": [],
-      "ausencias": 1,
+      "ausencias": 2,
       "uid": "3bc9ef430fbfe366",
       "total_mensal": 1100.0,
       "regiao": "Alto de Pinheiros",
@@ -6237,45 +6237,6 @@
     },
     {
       "fonte": "chavesnamao",
-      "id_fonte": "43752205",
-      "url": "https://www.chavesnamao.com.br/imovel/conj-comercial-sala-para-alugar-sp-paulinia-nova-paulinia-RS1400/id-43752205/",
-      "titulo": "Sala Comercial para locação em bairro central de Paulínia/SP próximo ao hospital.",
-      "descricao": "",
-      "bairro": "Nova Paulínia",
-      "municipio": "Paulínia",
-      "endereco": null,
-      "aluguel": 1400.0,
-      "condominio": null,
-      "iptu": null,
-      "outras_taxas": null,
-      "mobiliado": null,
-      "contas_incluidas": [],
-      "caucao": null,
-      "quartos": null,
-      "area_m2": 13.0,
-      "tipo": "comercial_ou_outro",
-      "data_publicacao": null,
-      "telefone": null,
-      "whatsapp_link": null,
-      "anunciante": null,
-      "preco_titulo": null,
-      "alertas": [],
-      "ausencias": 3,
-      "uid": "7339fd8b8afeb1f4",
-      "total_mensal": 1400.0,
-      "regiao": "Nova Paulínia",
-      "pontuacao": 0,
-      "motivos": [
-        "tipo não procurado (comercial_ou_outro)"
-      ],
-      "categoria": "descartado",
-      "status": "indisponivel",
-      "primeira_vez": "2026-11-04T05:27:20+00:00",
-      "ultima_verificacao": "2026-12-18T01:29:35+00:00",
-      "duplicata_de": null
-    },
-    {
-      "fonte": "chavesnamao",
       "id_fonte": "34064184",
       "url": "https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-cidade-jardim-RS1008/id-34064184/",
       "titulo": "Kitnet / Stúdio para Aluguel - Cidade Jardim, 1 Quarto,  56 m² - Campinas",
@@ -6431,5 +6392,5 @@
       "duplicata_de": null
     }
   ],
-  "descartados_qtd": 260
+  "descartados_qtd": 261
 }
