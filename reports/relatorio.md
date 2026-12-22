@@ -1,17 +1,17 @@
-# RADAR MORADIA — relatório de 2026-12-22T03:20:28+00:00
+# RADAR MORADIA — relatório de 2026-12-22T17:58:28+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 234 | — |
+| chavesnamao | ok | 203 | — |
 
 **Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 172 indisponíveis
 
 ## 📊 Panorama da área-alvo
-- Anúncios do tipo procurado na área-alvo (ativos): **6**; acima do teto: **5**.
-- Mais baratos acima do teto (referência de mercado, **não elegíveis**): [R$ 1.132,00 — Cidade Universitária](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-cidade-universitaria-RS1132/id-31905793/); [R$ 1.200,00 — Jardim Santa Genebra II (Barão Geraldo)](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-santa-genebra-ii-barao-geraldo-RS1200/id-48745443/); [R$ 1.290,00 — Cidade Universitária](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-cidade-universitaria-RS1290/id-33176872/); [R$ 1.300,00 — Jardim Vista Alegre](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-paulinia-jardim-vista-alegre-RS1300/id-49290482/); [R$ 1.300,00 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1300/id-39390422/)
+- Anúncios do tipo procurado na área-alvo (ativos): **7**; acima do teto: **6**.
+- Mais baratos acima do teto (referência de mercado, **não elegíveis**): [R$ 1.156,26 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1156/id-16886693/); [R$ 1.200,00 — Jardim Santa Genebra II (Barão Geraldo)](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-santa-genebra-ii-barao-geraldo-RS1200/id-48745443/); [R$ 1.290,00 — Cidade Universitária](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-cidade-universitaria-RS1290/id-33176872/); [R$ 1.300,00 — Jardim Vista Alegre](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-paulinia-jardim-vista-alegre-RS1300/id-49290482/); [R$ 1.300,00 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1300/id-39390422/)
 
 ## 🟢 Prioridade (até R$ 900,00)
 
