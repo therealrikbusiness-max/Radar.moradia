@@ -1,16 +1,16 @@
-# RADAR MORADIA — relatório de 2026-12-24T17:45:19+00:00
+# RADAR MORADIA — relatório de 2026-12-25T02:35:35+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 232 | — |
+| chavesnamao | ok | 226 | — |
 
-**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 190 indisponíveis
+**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 191 indisponíveis
 
 ## 📊 Panorama da área-alvo
-- Anúncios do tipo procurado na área-alvo (ativos): **7**; acima do teto: **6**.
+- Anúncios do tipo procurado na área-alvo (ativos): **8**; acima do teto: **7**.
 - Mais baratos acima do teto (referência de mercado, **não elegíveis**): [R$ 1.156,26 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1156/id-16886693/); [R$ 1.200,00 — Jardim Santa Genebra II (Barão Geraldo)](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-santa-genebra-ii-barao-geraldo-RS1200/id-48745443/); [R$ 1.290,00 — Cidade Universitária](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-cidade-universitaria-RS1290/id-33176872/); [R$ 1.300,00 — Jardim Vista Alegre](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-paulinia-jardim-vista-alegre-RS1300/id-49290482/); [R$ 1.300,00 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1300/id-39390422/)
 
 ## 🟢 Prioridade (até R$ 900,00)
@@ -26,7 +26,7 @@ _Nenhum anúncio nesta categoria._
 - **Mobiliado:** não informado · **Contas incluídas:** não informado
 - **Caução/garantia:** não informado
 - **Contato:** não informado · WhatsApp: —
-- **Publicado:** não informado · **Verificado:** 2026-12-24T17:45:19+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
+- **Publicado:** não informado · **Verificado:** 2026-12-25T02:35:35+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
 - **Pontuação:** 43/100 — região: Alto de Pinheiros (+10); tipo: casa_1_quarto (+15); total R$ 1.100 (+18)
 
 ## 🟠 Preço divergente — título cita valor dentro do teto (verificar no anúncio)

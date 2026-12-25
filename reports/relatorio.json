@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T17:45:19+00:00",
+  "gerado_em": "2026-12-25T02:35:35+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,7 +11,7 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 232,
+      "coletados": 226,
       "paginas": 23,
       "cobertura_completa": true,
       "erros": []
@@ -57,15 +57,15 @@
       "categoria": "elegivel",
       "status": "repetido",
       "primeira_vez": "2026-12-11T04:25:05+00:00",
-      "ultima_verificacao": "2026-12-24T17:45:19+00:00",
+      "ultima_verificacao": "2026-12-25T02:35:35+00:00",
       "duplicata_de": null
     }
   ],
   "verificar_preco": [],
   "excepcionais_acima_do_teto": [],
   "panorama": {
-    "na_area_tipo": 7,
-    "acima_do_teto": 6,
+    "na_area_tipo": 8,
+    "acima_do_teto": 7,
     "menor_acima_do_teto": 1156.26
   },
   "indisponiveis": [
@@ -7532,6 +7532,45 @@
       "status": "indisponivel",
       "primeira_vez": "2026-12-11T04:25:05+00:00",
       "ultima_verificacao": "2026-12-23T02:21:50+00:00",
+      "duplicata_de": null
+    },
+    {
+      "fonte": "chavesnamao",
+      "id_fonte": "50119937",
+      "url": "https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-flamboyant-RS990/id-50119937/",
+      "titulo": "Kitnet / Stúdio para Aluguel - Jardim Flamboyant, 1 Quarto,  27 m² - Campinas",
+      "descricao": "",
+      "bairro": "Jardim Flamboyant",
+      "municipio": "Campinas",
+      "endereco": null,
+      "aluguel": 990.0,
+      "condominio": null,
+      "iptu": null,
+      "outras_taxas": null,
+      "mobiliado": null,
+      "contas_incluidas": [],
+      "caucao": null,
+      "quartos": 1,
+      "area_m2": 27.0,
+      "tipo": "kitnet",
+      "data_publicacao": null,
+      "telefone": null,
+      "whatsapp_link": null,
+      "anunciante": null,
+      "preco_titulo": null,
+      "alertas": [],
+      "ausencias": 3,
+      "uid": "6041667a22dd0d07",
+      "total_mensal": 990.0,
+      "regiao": null,
+      "pontuacao": 0,
+      "motivos": [
+        "fora da área (Jardim Flamboyant / Campinas)"
+      ],
+      "categoria": "descartado",
+      "status": "indisponivel",
+      "primeira_vez": "2026-12-23T17:54:23+00:00",
+      "ultima_verificacao": "2026-12-23T17:54:23+00:00",
       "duplicata_de": null
     }
   ],
