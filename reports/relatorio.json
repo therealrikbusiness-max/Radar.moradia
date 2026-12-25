@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T02:35:35+00:00",
+  "gerado_em": "2026-12-25T17:46:40+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,7 +11,7 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 226,
+      "coletados": 224,
       "paginas": 23,
       "cobertura_completa": true,
       "erros": []
@@ -57,7 +57,7 @@
       "categoria": "elegivel",
       "status": "repetido",
       "primeira_vez": "2026-12-11T04:25:05+00:00",
-      "ultima_verificacao": "2026-12-25T02:35:35+00:00",
+      "ultima_verificacao": "2026-12-25T17:46:40+00:00",
       "duplicata_de": null
     }
   ],
@@ -7574,5 +7574,5 @@
       "duplicata_de": null
     }
   ],
-  "descartados_qtd": 252
+  "descartados_qtd": 253
 }
