@@ -3,3 +3,8 @@
 2026-12-27 01:31:50,018 INFO radar.fonte.chavesnamao: 226 anúncios únicos em 23 páginas
 2026-12-27 01:31:50,082 INFO radar: 4 anúncios de chavesnamao marcados como indisponíveis
 2026-12-27 01:31:50,224 INFO radar: Resumo: {'fontes': [{'fonte': 'chavesnamao', 'ok': True, 'bloqueada': False, 'coletados': 226, 'paginas': 23, 'cobertura_completa': True, 'erros': []}], 'total_banco': 447, 'prioridade': 0, 'elegiveis': 1, 'excepcionais': 0, 'requisicoes': 26}
+2026-12-27 17:23:26,948 INFO radar: Fonte imobiliaria_exemplo desativada na configuração
+2026-12-27 17:23:26,948 INFO radar: Coletando fonte chavesnamao
+2026-12-27 17:25:07,135 INFO radar.fonte.chavesnamao: 230 anúncios únicos em 23 páginas
+2026-12-27 17:25:07,181 INFO radar: 2 anúncios de chavesnamao marcados como indisponíveis
+2026-12-27 17:25:07,256 INFO radar: Resumo: {'fontes': [{'fonte': 'chavesnamao', 'ok': True, 'bloqueada': False, 'coletados': 230, 'paginas': 23, 'cobertura_completa': True, 'erros': []}], 'total_banco': 448, 'prioridade': 0, 'elegiveis': 1, 'excepcionais': 0, 'requisicoes': 26}
