@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T17:23:26+00:00",
+  "gerado_em": "2026-12-28T02:09:31+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,7 +11,7 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 230,
+      "coletados": 217,
       "paginas": 23,
       "cobertura_completa": true,
       "erros": []
@@ -57,7 +57,7 @@
       "categoria": "elegivel",
       "status": "repetido",
       "primeira_vez": "2026-12-11T04:25:05+00:00",
-      "ultima_verificacao": "2026-12-27T17:23:26+00:00",
+      "ultima_verificacao": "2026-12-28T02:09:31+00:00",
       "duplicata_de": null
     }
   ],
@@ -3015,45 +3015,6 @@
       "categoria": "descartado",
       "status": "indisponivel",
       "primeira_vez": "2026-11-24T21:11:48+00:00",
-      "ultima_verificacao": "2026-11-26T20:11:55+00:00",
-      "duplicata_de": null
-    },
-    {
-      "fonte": "chavesnamao",
-      "id_fonte": "49127012",
-      "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-sp-campinas-jardim-san-diego-RS1360/id-49127012/",
-      "titulo": "Apartamento para Aluguel - Jardim San Diego, 2 Quartos,  45 m² - Campinas",
-      "descricao": "",
-      "bairro": "Jardim San Diego",
-      "municipio": "Campinas",
-      "endereco": null,
-      "aluguel": 1360.0,
-      "condominio": null,
-      "iptu": null,
-      "outras_taxas": null,
-      "mobiliado": null,
-      "contas_incluidas": [],
-      "caucao": null,
-      "quartos": 2,
-      "area_m2": 45.0,
-      "tipo": "apartamento",
-      "data_publicacao": null,
-      "telefone": null,
-      "whatsapp_link": null,
-      "anunciante": null,
-      "preco_titulo": null,
-      "alertas": [],
-      "ausencias": 3,
-      "uid": "3de7e0d413c453f2",
-      "total_mensal": 1360.0,
-      "regiao": null,
-      "pontuacao": 0,
-      "motivos": [
-        "fora da área (Jardim San Diego / Campinas)"
-      ],
-      "categoria": "descartado",
-      "status": "indisponivel",
-      "primeira_vez": "2026-11-23T22:39:35+00:00",
       "ultima_verificacao": "2026-11-26T20:11:55+00:00",
       "duplicata_de": null
     },
@@ -7733,5 +7694,5 @@
       "duplicata_de": null
     }
   ],
-  "descartados_qtd": 252
+  "descartados_qtd": 254
 }
