@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T21:30:38+00:00",
+  "gerado_em": "2026-12-29T04:13:26+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,7 +11,7 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 214,
+      "coletados": 233,
       "paginas": 23,
       "cobertura_completa": true,
       "erros": []
@@ -44,7 +44,7 @@
       "anunciante": null,
       "preco_titulo": null,
       "alertas": [],
-      "ausencias": 0,
+      "ausencias": 1,
       "uid": "3bc9ef430fbfe366",
       "total_mensal": 1100.0,
       "regiao": "Alto de Pinheiros",
@@ -7736,5 +7736,5 @@
       "duplicata_de": null
     }
   ],
-  "descartados_qtd": 253
+  "descartados_qtd": 254
 }
