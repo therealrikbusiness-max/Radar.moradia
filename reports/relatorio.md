@@ -1,13 +1,13 @@
-# RADAR MORADIA — relatório de 2026-12-29T18:50:37+00:00
+# RADAR MORADIA — relatório de 2026-12-30T02:42:14+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 213 | — |
+| chavesnamao | ok | 194 | — |
 
-**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 196 indisponíveis
+**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 197 indisponíveis
 
 ## 📊 Panorama da área-alvo
 - Anúncios do tipo procurado na área-alvo (ativos): **6**; acima do teto: **5**.

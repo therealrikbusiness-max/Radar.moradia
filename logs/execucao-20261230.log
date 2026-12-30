@@ -1,0 +1,5 @@
+2026-12-30 02:42:14,918 INFO radar: Fonte imobiliaria_exemplo desativada na configuração
+2026-12-30 02:42:14,919 INFO radar: Coletando fonte chavesnamao
+2026-12-30 02:43:55,142 INFO radar.fonte.chavesnamao: 194 anúncios únicos em 23 páginas
+2026-12-30 02:43:55,190 INFO radar: 3 anúncios de chavesnamao marcados como indisponíveis
+2026-12-30 02:43:55,274 INFO radar: Resumo: {'fontes': [{'fonte': 'chavesnamao', 'ok': True, 'bloqueada': False, 'coletados': 194, 'paginas': 23, 'cobertura_completa': True, 'erros': []}], 'total_banco': 451, 'prioridade': 0, 'elegiveis': 1, 'excepcionais': 0, 'requisicoes': 26}
