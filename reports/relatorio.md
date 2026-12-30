@@ -1,17 +1,17 @@
-# RADAR MORADIA — relatório de 2026-12-30T02:42:14+00:00
+# RADAR MORADIA — relatório de 2026-12-30T18:27:10+00:00
 
 Critérios: total até **R$ 900,00** (prioridade) e teto **R$ 1.100,00**, Paulínia e Barão Geraldo/Campinas, kitnet, studio, edícula, casa de fundos, casa de 1 quarto ou casa pequena.
 
 ## Fontes nesta execução
 | Fonte | Situação | Anúncios coletados | Observação |
 |---|---|---|---|
-| chavesnamao | ok | 194 | — |
+| chavesnamao | ok | 212 | — |
 
-**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 197 indisponíveis
+**Resumo:** 0 prioridade · 1 elegíveis · 0 a verificar · 0 excepcionais (acima do teto) · 0 novos relevantes · 202 indisponíveis
 
 ## 📊 Panorama da área-alvo
-- Anúncios do tipo procurado na área-alvo (ativos): **6**; acima do teto: **5**.
-- Mais baratos acima do teto (referência de mercado, **não elegíveis**): [R$ 1.156,26 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1156/id-16886693/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.200,00 — Jardim Santa Genebra II (Barão Geraldo)](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-jardim-santa-genebra-ii-barao-geraldo-RS1200/id-48745443/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.300,00 — Jardim Vista Alegre](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-paulinia-jardim-vista-alegre-RS1300/id-49290482/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.300,00 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1300/id-39390422/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.330,00 — Bosque de Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-bosque-de-barao-geraldo-RS1330/id-48572928/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis)
+- Anúncios do tipo procurado na área-alvo (ativos): **4**; acima do teto: **3**.
+- Mais baratos acima do teto (referência de mercado, **não elegíveis**): [R$ 1.300,00 — Jardim Vista Alegre](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-paulinia-jardim-vista-alegre-RS1300/id-49290482/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.300,00 — Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-barao-geraldo-RS1300/id-39390422/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis); [R$ 1.330,00 — Bosque de Barão Geraldo](https://www.chavesnamao.com.br/imovel/kitnet-studio-para-alugar-sp-campinas-bosque-de-barao-geraldo-RS1330/id-48572928/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis)
 
 ## 🟢 Prioridade (até R$ 900,00)
 
@@ -26,7 +26,7 @@ _Nenhum anúncio nesta categoria._
 - **Mobiliado:** não informado · **Contas incluídas:** não informado
 - **Caução/garantia:** não informado
 - **Contato:** não informado · WhatsApp: —
-- **Publicado:** não informado · **Verificado:** 2026-12-29T18:50:37+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
+- **Publicado:** não informado · **Verificado:** 2026-12-30T18:27:10+00:00 · **Status:** repetido · **Fonte:** chavesnamao (id 43000604)
 - **Pontuação:** 43/100 — região: Alto de Pinheiros (+10); tipo: casa_1_quarto (+15); total R$ 1.100 (+18)
 
 ## 🟠 Preço divergente — título cita valor dentro do teto (verificar no anúncio)
