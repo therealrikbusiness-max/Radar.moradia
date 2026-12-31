@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T18:27:10+00:00",
+  "gerado_em": "2026-12-31T02:43:01+00:00",
   "criterios": {
     "prioridade_max": 900,
     "teto": 1100,
@@ -11,8 +11,8 @@
       "fonte": "chavesnamao",
       "ok": true,
       "bloqueada": false,
-      "coletados": 212,
-      "paginas": 23,
+      "coletados": 219,
+      "paginas": 22,
       "cobertura_completa": true,
       "erros": []
     }
@@ -57,7 +57,7 @@
       "categoria": "elegivel",
       "status": "repetido",
       "primeira_vez": "2026-12-11T04:25:05+00:00",
-      "ultima_verificacao": "2026-12-30T18:27:10+00:00",
+      "ultima_verificacao": "2026-12-31T02:43:01+00:00",
       "duplicata_de": null
     }
   ],
@@ -8013,7 +8013,85 @@
       "primeira_vez": "2026-12-26T16:52:12+00:00",
       "ultima_verificacao": "2026-12-29T04:13:26+00:00",
       "duplicata_de": null
+    },
+    {
+      "fonte": "chavesnamao",
+      "id_fonte": "20826809",
+      "url": "https://www.chavesnamao.com.br/imovel/conj-comercial-sala-para-alugar-sp-campinas-jardim-america-RS1300/id-20826809/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis",
+      "titulo": "Sala comercial",
+      "descricao": "",
+      "bairro": "Jardim América",
+      "municipio": "Campinas",
+      "endereco": null,
+      "aluguel": 1300.0,
+      "condominio": null,
+      "iptu": null,
+      "outras_taxas": null,
+      "mobiliado": null,
+      "contas_incluidas": [],
+      "caucao": null,
+      "quartos": null,
+      "area_m2": 37.71,
+      "tipo": "comercial_ou_outro",
+      "data_publicacao": null,
+      "telefone": null,
+      "whatsapp_link": null,
+      "anunciante": null,
+      "preco_titulo": null,
+      "alertas": [],
+      "ausencias": 3,
+      "uid": "0209afbc4c3b3f13",
+      "total_mensal": 1300.0,
+      "regiao": null,
+      "pontuacao": 0,
+      "motivos": [
+        "fora da área (Jardim América / Campinas)"
+      ],
+      "categoria": "descartado",
+      "status": "indisponivel",
+      "primeira_vez": "2026-11-04T05:27:20+00:00",
+      "ultima_verificacao": "2026-12-29T18:50:37+00:00",
+      "duplicata_de": null
+    },
+    {
+      "fonte": "chavesnamao",
+      "id_fonte": "49111572",
+      "url": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-sp-campinas-jardim-campos-eliseos-RS1380/id-49111572/?utm_source=outro&utm_medium=mcp&utm_campaign=mcp_portal&utm_content=buscar_imoveis",
+      "titulo": "Casa para Aluguel - Campos Elíseos , 1 Quarto,  50 m² - Campinas",
+      "descricao": "",
+      "bairro": "Jardim Campos Elíseos",
+      "municipio": "Campinas",
+      "endereco": null,
+      "aluguel": 1380.0,
+      "condominio": null,
+      "iptu": null,
+      "outras_taxas": null,
+      "mobiliado": null,
+      "contas_incluidas": [],
+      "caucao": null,
+      "quartos": 1,
+      "area_m2": 50.0,
+      "tipo": "casa_1_quarto",
+      "data_publicacao": null,
+      "telefone": null,
+      "whatsapp_link": null,
+      "anunciante": null,
+      "preco_titulo": null,
+      "alertas": [],
+      "ausencias": 3,
+      "uid": "a1bfdf68b97b7b9f",
+      "total_mensal": 1380.0,
+      "regiao": null,
+      "pontuacao": 0,
+      "motivos": [
+        "fora da área (Jardim Campos Elíseos / Campinas)"
+      ],
+      "categoria": "descartado",
+      "status": "indisponivel",
+      "primeira_vez": "2026-12-29T18:50:37+00:00",
+      "ultima_verificacao": "2026-12-29T18:50:37+00:00",
+      "duplicata_de": null
     }
   ],
-  "descartados_qtd": 248
+  "descartados_qtd": 247
 }
